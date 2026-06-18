@@ -1,0 +1,6 @@
+{
+  "tool": "accessibility_review",
+  "args": {
+    "code": "pages/index.tsx"
+  }
+}
